@@ -1,0 +1,102 @@
+            task 1 
+# Employee Attrition Prediction Using Machine Learning
+
+## Overview
+
+This project predicts employee attrition using machine learning algorithms. The goal is to identify employees who are likely to leave the organization based on workplace, demographic, and satisfaction-related factors.
+
+## Features
+
+* Data preprocessing and cleaning
+* Exploratory Data Analysis (EDA)
+* Feature engineering
+* Multiple machine learning models
+* Model comparison and evaluation
+* ROC Curve and Confusion Matrix visualization
+
+## Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* Scikit-Learn
+* XGBoost
+
+## Project Structure
+
+Employee_Attrition_Project/
+
+│
+
+├── Employee_Attrition.ipynb
+
+├── README.md
+
+├── Report.pdf
+
+├── requirements.txt
+
+└── dataset.csv
+
+## Installation
+
+1. Clone the repository
+
+git clone <repository-link>
+
+2. Install dependencies
+
+pip install -r requirements.txt
+
+3. Run Jupyter Notebook
+
+jupyter notebook
+
+4. Open Employee_Attrition.ipynb
+
+## Machine Learning Models
+
+* Logistic Regression
+* Decision Tree
+* Random Forest
+* Gradient Boosting
+* XGBoost
+
+## Evaluation Metrics
+
+* Accuracy
+* Precision
+* Recall
+* F1 Score
+* ROC-AUC Score
+
+## Visualizations
+
+* Attrition Distribution
+* Department-wise Attrition
+* Satisfaction Analysis
+* Correlation Heatmap
+* Confusion Matrix
+* ROC Curve
+
+## Applications
+
+* Human Resource Analytics
+* Employee Retention Strategy
+* Workforce Planning
+* Predictive HR Management
+
+## Future Scope
+
+* Web Deployment
+* Real-Time Monitoring
+* Deep Learning Integration
+* Cloud Deployment
+
+## Author
+
+Internship Project
+
+Employee Attrition Prediction Using Machine Learning
